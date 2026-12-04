@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class AcademicErpApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(AcademicErpApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(AcademicErpApplication.class, args);
+    }
 
 }

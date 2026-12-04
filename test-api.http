@@ -1,0 +1,10 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+### Get all available courses
+GET http://localhost:8081/api/courses
+
+### Get selected courses (replace 1 with your student ID)
+GET http://localhost:8081/api/selections/1/selected-courses
