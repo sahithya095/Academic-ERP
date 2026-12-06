@@ -1,0 +1,58 @@
+
+.header {
+    background: #ffffff;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e7eaf1;
+}
+
+.brand,
+.student-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    background: #263c91;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 20px;
+    color: #202d55;
+}
+
+.brand p,
+.student-info span {
+    margin: 3px 0 0;
+    display: block;
+    color: #7b8498;
+    font-size: 12px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e8edff;
+    color: #263c91;
+    font-weight: bold;
+}
+
+.student-info strong {
+    color: #27314e;
+    font-size: 14px;
+}

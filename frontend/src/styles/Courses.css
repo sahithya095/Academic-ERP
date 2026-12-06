@@ -1,0 +1,142 @@
+
+.courses-section {
+    margin-top: 35px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h3 {
+    margin: 0 0 7px;
+    color: #202d55;
+    font-size: 20px;
+}
+
+.section-heading p,
+.section-heading > span {
+    color: #7b8498;
+    font-size: 13px;
+    margin: 0;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.course-card {
+    background: white;
+    border: 1px solid #e8eaf0;
+    border-radius: 13px;
+    padding: 21px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.course-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(35, 50, 90, 0.08);
+}
+
+.course-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.course-code {
+    color: #263c91;
+    background: #edf0ff;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status {
+    color: #26834a;
+    background: #e9f8ef;
+    padding: 6px 9px;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+.status.selected {
+    color: #263c91;
+    background: #edf0ff;
+}
+
+.course-card h4 {
+    min-height: 44px;
+    margin: 18px 0;
+    color: #202d55;
+    font-size: 17px;
+}
+
+.course-detail {
+    padding: 11px 0;
+    border-top: 1px solid #edf0f4;
+}
+
+.course-detail span,
+.course-detail strong {
+    display: block;
+}
+
+.course-detail span {
+    color: #8991a2;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.course-detail strong {
+    color: #39435d;
+    font-size: 13px;
+}
+
+.course-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 11px;
+    background: #263c91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.course-btn:hover:not(:disabled) {
+    background: #1d2e73;
+}
+
+.course-btn:disabled {
+    background: #aeb6d1;
+    cursor: not-allowed;
+}
+
+.course-btn.remove-course {
+    background: #fff0f0;
+    color: #c33e3e;
+}
+
+.course-btn.remove-course:hover {
+    background: #ffe0e0;
+}
+
+@media (max-width: 950px) {
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+}

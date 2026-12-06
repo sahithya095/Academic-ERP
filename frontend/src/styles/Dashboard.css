@@ -1,0 +1,233 @@
+
+/* Welcome section */
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    color: #596fc2;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome h2 {
+    margin: 8px 0;
+    font-size: 30px;
+    color: #202d55;
+}
+
+.welcome p,
+.selection-heading p {
+    color: #7b8498;
+    margin: 0;
+    font-size: 14px;
+}
+
+.semester {
+    background: white;
+    border: 1px solid #e8eaf0;
+    padding: 15px 22px;
+    border-radius: 12px;
+}
+
+.semester span,
+.semester strong {
+    display: block;
+}
+
+.semester span {
+    font-size: 12px;
+    color: #7b8498;
+    margin-bottom: 5px;
+}
+
+.semester strong {
+    color: #263c91;
+}
+
+/* Statistics */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #e8eaf0;
+    border-radius: 13px;
+    padding: 20px;
+}
+
+.stat-card span {
+    display: block;
+    color: #7b8498;
+    font-size: 13px;
+}
+
+.stat-card strong {
+    display: block;
+    margin-top: 10px;
+    font-size: 27px;
+    color: #263c91;
+}
+
+/* Selection panel */
+
+.selection-panel {
+    background: white;
+    border: 1px solid #e8eaf0;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 35px;
+}
+
+.selection-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.selection-heading h3 {
+    margin: 0 0 7px;
+    color: #202d55;
+    font-size: 19px;
+}
+
+.count {
+    color: #263c91;
+    background: #edf0ff;
+    border-radius: 9px;
+    padding: 9px 15px;
+    font-weight: bold;
+}
+
+.progress {
+    height: 8px;
+    border-radius: 20px;
+    background: #edf0f6;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #5269bd;
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+.selected-list {
+    display: grid;
+    gap: 10px;
+}
+
+.selected-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8f9fd;
+    padding: 13px 16px;
+    border-radius: 9px;
+}
+
+.selected-item strong,
+.selected-item span {
+    display: block;
+}
+
+.selected-item strong {
+    color: #263c91;
+    font-size: 13px;
+}
+
+.selected-item span {
+    margin-top: 4px;
+    font-size: 13px;
+    color: #444;
+}
+
+.remove-btn {
+    background: #fff0f0;
+    color: #c33e3e;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.finalize-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 9px;
+    background: #263c91;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.finalize-btn:disabled {
+    background: #aeb6d1;
+    cursor: not-allowed;
+}
+
+.hint,
+.empty {
+    color: #7b8498;
+    font-size: 13px;
+    margin-top: 14px;
+}
+
+/* Alerts */
+
+.alert {
+    padding: 13px 16px;
+    border-radius: 9px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.success {
+    background: #e9f8ef;
+    color: #247342;
+}
+
+.error {
+    background: #fff0f0;
+    color: #b52d2d;
+}
+
+/* Responsive design */
+
+@media (max-width: 750px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome {
+        align-items: flex-start;
+        gap: 18px;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 450px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .selection-heading {
+        align-items: flex-start;
+    }
+}
